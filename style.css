@@ -1,101 +1,114 @@
+/* --- Global Styles --- */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Clean, monospaced font for the terminal look */
+    font-family: 'Courier New', Courier, monospace;
 }
 
 body {
-    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    background-color: black;
+    color: white;
     height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 20px;
 }
 
-.card-container {
-    perspective: 1000px;
-}
-
-.card {
-    background: rgba(255, 255, 255, 0.95);
-    padding: 2.5rem;
-    border-radius: 20px;
-    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+/* --- Container Styling --- */
+.main-container {
+    width: 600px;
+    max-width: 100%;
     text-align: center;
-    width: 350px;
-    transition: transform 0.3s ease;
 }
 
-.card:hover {
-    transform: translateY(-10px);
-}
-
-.profile-pic {
-    width: 80px;
-    height: 80px;
-    background: #2a5298;
-    color: white;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 2rem;
-    font-weight: bold;
-    margin: 0 auto 1rem;
-}
-
-h1 {
-    color: #333;
+/* --- Cyan Heading Styling --- */
+.cyan-heading {
+    color: #00ffff; /* Cyan */
     font-size: 1.8rem;
-    margin-bottom: 0.5rem;
+    font-weight: bold;
+    margin-bottom: 30px; /* MISSION 1: Social Distancing MARGIN */
 }
 
-.tagline {
-    color: #666;
+/* --- Main Content Box Styling --- */
+.content-box {
+    /* MISSION 1: Added mandatory properties */
+    border: 2px solid #00ff00; /* The main BORDER (Green) */
+    padding: 40px;            /* Internal PADDING (Breathing Space) */
+    
+    background-color: transparent;
+    border-radius: 8px; /* Slight rounding on corners */
+    text-align: left; /* Text aligns left inside the box */
+}
+
+/* --- Green Heading Styling --- */
+.green-heading {
+    color: #00ff00; /* Neon Green */
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 20px; /* MISSION 1: Social Distancing MARGIN */
+}
+
+/* --- Example Heading Styling (The bold, italic one) --- */
+.example-heading {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
     font-style: italic;
-    margin-bottom: 1.5rem;
+    
+    /* MISSION 1: Precision MARGIN debug check: margin-top/bottom exactly 20px */
+    margin-top: 25px;
+    margin-bottom: 25px;
 }
 
-.details {
-    text-align: left;
-    background: #f8f9fa;
-    padding: 1rem;
-    border-radius: 10px;
-    margin-bottom: 1.5rem;
+/* --- White Text Styling --- */
+.white-text {
+    color: white;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 25px; /* MISSION 1: Social Distancing MARGIN */
 }
 
-.info-item {
-    margin-bottom: 0.5rem;
-    font-size: 0.9rem;
-    color: #444;
+/* --- Photo Container Styling --- */
+.photo-container {
+    display: flex;
+    justify-content: left;
+    
+    /* MISSION 1: Added Social Distancing MARGIN below photo */
+    margin-bottom: 30px;
 }
 
-.btn {
-    display: block;
-    padding: 0.8rem;
-    margin: 0.5rem 0;
+.photo-container img {
+    /* MISSION 1: Visual layout BORDER debug: border shows on the photo */
+    border: 3px solid #00ff00; /* BORDER (Green) */
+    
+    width: 250px; /* Fixed width for the photo */
+    height: auto;
+    border-radius: 4px;
+}
+
+/* --- Button Styling --- */
+.links-section {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.button {
+    display: inline-block;
+    color: #00ffff; /* Cyan buttons */
     text-decoration: none;
-    border-radius: 8px;
-    font-weight: 600;
-    transition: 0.2s;
+    font-weight: bold;
+    font-size: 1rem;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+    
+    /* MISSION 1: Social Distancing MARGIN-RIGHT: exactly 15px */
+    margin-right: 15px; 
 }
 
-.primary {
-    background: #2a5298;
+.button:hover {
     color: white;
-}
-
-.primary:hover {
-    background: #1e3c72;
-}
-
-.secondary {
-    border: 2px solid #2a5298;
-    color: #2a5298;
-}
-
-.secondary:hover {
-    background: #2a5298;
-    color: white;
+    border-bottom: 2px solid #00ffff;
 }
