@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roy Anik | Business Card (STU)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1 class="cyan-heading">Welcome to Roy Anik's Profile</h1>
+
+        <div class="content-box">
+            
+            <h2 class="green-heading">First part</h2>
+            <p class="white-text">
+                Hello! My name is Roy Anik (2026300022). I am an engineering student at Seoul Theological University studying Global Advanced Integrated Engineering.
+            </p>
+
+            <div class="example-heading">
+                class selector example
+            </div>
+
+            <h2 class="green-heading">Second part</h2>
+            <p class="white-text">
+                This is my 30-day challenge progress. Here is my photo.
+            </p>
+            
+            <div class="photo-container">
+                <img src="profile.png" alt="Roy Anik Profile Photo">
+            </div>
+
+            <div class="links-section">
+                <a href="YOUR_GOOGLE_DOC_LINK" target="_blank" class="button">Shortcuts Doc</a>
+                <a href="https://github.com/yourusername" target="_blank" class="button">GitHub</a>
+            </div> class="card"
+
+        </div>
+    </div>
+</body>
+
+</div>
+</html>
